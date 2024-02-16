@@ -19,4 +19,7 @@
 * Se o usuário selecionar "Y", o programa deve encerrar.
 * Se o usuário selecionar "N", o programa deve retornar à tela inicial.
 
+# Requisitos Não Funcionais
+
+
 
