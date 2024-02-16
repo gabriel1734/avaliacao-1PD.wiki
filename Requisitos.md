@@ -23,6 +23,9 @@
 ### RNF01 - Linguagens de programação
 * O sistema deve ser escrito na linguagem de programação C#, utilizando a versão 8.0.101 ou superior do .NET.
 
+### RNF02 - Ambiente de execução
+* O sistema deve ser executado em ambiente Microsoft Windows, Linux e Mac
+
 
 
 
