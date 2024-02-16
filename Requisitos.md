@@ -14,5 +14,9 @@
 * Se os dados forem alterados, o programa deve utilizar a nova proporção ao calcular o combustível mais vantajoso.
 * Após realizar as edições e/ou cálculos, o programa deve retornar à tela inicial.
 
-### RF03
+### RF03 (Sair)
+* Ao selecionar a opção de sair, o programa deve perguntar ao usuário se ele realmente deseja sair, apresentando as opções "Y" ou "N".
+* Se o usuário selecionar "Y", o programa deve encerrar.
+* Se o usuário selecionar "N", o programa deve retornar à tela inicial.
+
 
