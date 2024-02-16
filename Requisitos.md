@@ -20,6 +20,9 @@
 * Se o usuário selecionar "N", o programa deve retornar à tela inicial.
 
 # Requisitos Não Funcionais
+### RNF01 - Linguagens de programação
+* O sistema deve ser escrito na linguagem de programação C#, utilizando a versão 8.0.101 ou superior do .NET.
+
 
 
 
