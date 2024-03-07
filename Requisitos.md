@@ -1,23 +1,91 @@
 # Requisitos Funcionais
 ##  Calcular combustível, Editar dados e Sair
 
-### RF01 (Calcular Combustível)
-* O usuário deve ser capaz de inserir o valor do etanol e da gasolina.
-* Os dados inseridos devem ser validados para garantir que sejam números válidos.
-* Após a validação dos dados, o programa deve exibir qual combustível é mais vantajoso com base nos preços inseridos.
-* Após exibir o resultado, o programa deve retornar à tela inicial.
+# RF01 (Calcular Combustível)
 
-### RF02 (Editar Dados)
-* O usuário deve ser capaz de informar os valores de consumo em km/l para etanol e gasolina.
-* Os dados inseridos devem ser validados para garantir que sejam números válidos.
-* Após a validação dos dados, o programa deve permitir o cálculo do combustível mais vantajoso utilizando a proporção de acordo com os dados informados.
-* Se os dados forem alterados, o programa deve utilizar a nova proporção ao calcular o combustível mais vantajoso.
-* Após realizar as edições e/ou cálculos, o programa deve retornar à tela inicial.
+### Função:
+Opção para iniciar o Calculo de combustível pelo valor do Litro
+
+
+### Descrição:
+Dá a entrada para que o usuário informe os valores por litro dos combustíveis(etanol e gasolina) 
+
+### Entradas:
+Valor inserido pelo usuário do tipo _**DOUBLE**_ para o valor dos combustíveis, e tipo **_INT_** para o tipo do carro
+
+### Origem:
+Usuário
+
+### Saída:
+Nenhuma
+
+### Ação:
+O usuário deve inserir os valores dos combustíveis e após isso o sistema exibe a melhor opção de combustível
+
+### Pré-Condição:
+O sistema deve estar em execução.
+
+### Pós-Condição:
+O sistema deve checar se os valores inseridos são validados e se sim ira apresentar a melhor opção de combustível
+
+### Efeitos colaterais
+Nenhum 
+
+# RF02 (Editar Dados)
+
+### Função:
+Após o usuário selecionar a opção ele é jogado ao RF05 
+
+### Descrição:
+Opção para jogar o Usuário para a próxima tela 
+
+### Entradas:
+Após selecionado a opção o usuário será jogado para a tela RF05 onde ira colocar os valores em km/l  
+### Origem:
+Usuário
+
+### Saída:
+Nenhuma
+
+### Ação:
+O usuário será jogado para a próxima função do sistema  
+
+### Pré-Condição:
+O sistema deve estar em execução.
+
+### Pós-Condição:
+O sistema deve checar se os valores inseridos são validados e se sim ira apresentar a melhor opção de km/l
+
+### Efeitos colaterais
+Nenhum 
+
 
 ### RF03 (Sair)
-* Ao selecionar a opção de sair, o programa deve perguntar ao usuário se ele realmente deseja sair, apresentando as opções "Y" ou "N".
-* Se o usuário selecionar "Y", o programa deve encerrar.
-* Se o usuário selecionar "N", o programa deve retornar à tela inicial.
+
+### Função:
+Encerra o sistema
+
+### Descrição:
+Realiza o encerramento do sistema
+### Entradas:
+Confirmação de Encerramento
+### Origem:
+Usuário
+
+### Saída:
+Nenhuma
+
+### Ação:
+Ao selecionar a opção de sair, o programa deve perguntar ao usuário se ele realmente deseja sair, apresentando as opções "Y" ou "N".
+ Se o usuário selecionar "Y", o programa deve encerrar.
+ Se o usuário selecionar "N", o programa deve retornar à tela inicial.
+### Pré-Condição:
+Nenuma
+### Pós-Condição:
+Nenhuma
+### Efeitos colaterais
+Nenhum 
+
 
 # Requisitos Não Funcionais
 ### RNF01 - Linguagens de programação
