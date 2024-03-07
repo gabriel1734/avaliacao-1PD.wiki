@@ -60,7 +60,7 @@ Classe que calcula e exibe a melhor opção de abastecimento com base na propor�
 ### Métodos
 - **public void CalculaCombustivel(double proporcao, int tipo)**
 
-Método que calcula a melhor opção de abastecimento com base na proporção e nos valores de combustíveis inseridos pelo usuário.
+> Método que calcula a melhor opção de abastecimento com base na proporção e nos valores de combustíveis inseridos pelo usuário.
 
     - **Entrada**
       - gasolina: double, valor do litro da gasolina.
@@ -71,7 +71,7 @@ Método que calcula a melhor opção de abastecimento com base na proporção e 
 
 ## Validador
 
-> Classe que possuí métodos para a validação das entradas inseridas pelo usuário.
+Classe que possuí métodos para a validação das entradas inseridas pelo usuário.
 
 ### Métodos
 
