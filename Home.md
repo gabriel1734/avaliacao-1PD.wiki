@@ -6,4 +6,3 @@ Por favor, consulte as seções a seguir de acordo com o desejado:
 * [Dicionário de Dados](https://github.com/tiagodocusse/ExemploAula1/wiki/Dicion%C3%A1rio-de-Dados), para consultar o dicionário de dados do sistema.
 
 
-test
