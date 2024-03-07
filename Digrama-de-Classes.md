@@ -15,7 +15,7 @@ Classe responsável pela inicialização do sistema.
 ### Métodos
 **static void Main()**
 
-Ponto de entrada do sistema.
+> Ponto de entrada do sistema.
 
 ## Carro
 
@@ -49,7 +49,7 @@ Classe que armazena as informações do carro.
 
 ## Combustivel
 
-> Classe que calcula e exibe a melhor opção de abastecimento com base na proporção, tipo de carro e os valores do usuário.
+Classe que calcula e exibe a melhor opção de abastecimento com base na proporção, tipo de carro e os valores do usuário.
 
 ### Atributos
 - double gasolina
@@ -76,7 +76,7 @@ Classe que armazena as informações do carro.
 ### Métodos
 
 - **public int Parser(string valor)**
-> Método que teve converter valores inseridos pelo usuário em números inteiros.
+> Método que tenta converter valores inseridos pelo usuário em números inteiros.
 
   - **Entrada**
 
@@ -87,7 +87,7 @@ Classe que armazena as informações do carro.
     - 0 quando o Parser falhar e uma mensagem de erro no console ou, se o Parser funcionar, retorna o número positivo inteiro.
 
 - **public double PaserDouble(string valor)**
-> Método que teve converter valores inseridos pelo usuário em números do tipo double.
+> Método que tenta converter valores inseridos pelo usuário em números do tipo double.
   - **Entrada**
 
     - valor: string, valor para fazer o Parse em um número do tipo double.
