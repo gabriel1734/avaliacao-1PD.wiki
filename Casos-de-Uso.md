@@ -1,5 +1,6 @@
 ### Os casos de uso descrevem o comportamento básico do sistema. A figura abaixo exibe o diagrama de casos de uso do sistema.
-![image](https://github.com/gabriel1734/avaliacao-1PD/assets/89266765/16e4ff54-a569-4a5c-a42f-c5ba764a9ea5)
+![Diagrama de casos de uso](https://github.com/gabriel1734/avaliacao-1PD/assets/161648575/0704be5e-cdce-4d9a-adf1-f0558c711ffd)
+
 
 # 1. Caso de Uso Calcular Combustível RF01
 Este caso de uso ocorre quando o usuário utiliza a primeira opção do sistema. O usuário informa o preço dos combustíveis (etanol e gasolina) e o sistema irá informar ao usuário qual o mais vantajoso utilizando a proporção de 70% entre o valor do etanol e da gasolina.
