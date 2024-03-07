@@ -60,7 +60,7 @@ O sistema deve checar se os valores inseridos são validados e se sim ira aprese
 Nenhum 
 
 
-### RF03 (Sair)
+# RF03 (Sair)
 
 ### Função:
 Encerra o sistema
@@ -80,11 +80,13 @@ Ao selecionar a opção de sair, o programa deve perguntar ao usuário se ele re
  Se o usuário selecionar "Y", o programa deve encerrar.
  Se o usuário selecionar "N", o programa deve retornar à tela inicial.
 ### Pré-Condição:
-Nenuma
+Nenhuma
 ### Pós-Condição:
 Nenhuma
 ### Efeitos colaterais
 Nenhum 
+
+
 
 
 # Requisitos Não Funcionais
