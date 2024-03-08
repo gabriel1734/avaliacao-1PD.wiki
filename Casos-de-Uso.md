@@ -7,13 +7,7 @@ Este caso de uso ocorre quando o usuário utiliza a primeira opção do sistema.
 
 Para maiores informações sobre o requisito, consulte o [RF01](https://github.com/gabriel1734/avaliacao-1PD/wiki/Requisitos#rf02-editar-dados).).
 
-Usuário
 
-# Pré-condição
-O sistema deve ter sido iniciado e nenhuma informação deve ter sido entrada.
-
-# Pós-condição
-O sistema realiza a operação de acordo com os dados de entrada e após é encerrado.
 
 # 2. Caso de Uso Editar Dados
 
@@ -21,12 +15,32 @@ Este caso de uso ocorre quando o usuário seleciona a segunda opção nela o usu
 
 Para maiores informações sobre o requisito, consulte o [RF02](https://github.com/gabriel1734/avaliacao-1PD/wiki/Requisitos#rf02-editar-dados).
 
-Autores
-Usuário
+# 3. caso de uso sair
+Este caso ocorre quando o usuário deseja encerrar o sistema onde o próprio pergunta ao usuário se ele deseja encerrar com sim[Y] ou não[N] 
 
-# Pré-condição
-O sistema deve ter sido iniciado e nenhuma informação deve ter sido entrada.
+Para maiores informações sobre o requisito, consulte o [RF03](https://github.com/gabriel1734/avaliacao-1PD/wiki/Requisitos#rf03-sair).
 
-# Pós-condição
-O sistema realiza a operação de acordo com os dados de entrada e é encerrado.
+# 4. caso de uso Inserir Valor do Litro (Etanol e Gasolina) 
+Este caso ocorre quando o Usuário seleciona a opção referente ao [RF01](https://github.com/gabriel1734/avaliacao-1PD/wiki/Requisitos#rf02-editar-dados)
+
+Para maiores informações sobre o requisito, consulte o [RF04](https://github.com/gabriel1734/avaliacao-1PD/wiki/Requisitos#rf04-inserir-o-valor-do-litro).
+
+# 5. caso de uso Inserir Valor do KM/L e tipo do Carro
+Este caso ocorre quando o usuário seleciona o [RF02](https://github.com/gabriel1734/avaliacao-1PD/wiki/Requisitos#rf02-editar-dados). Informa os valores para serem apresentados ao [RF07](https://github.com/gabriel1734/avaliacao-1PD/wiki/Requisitos#rf07-altera%C3%A7%C3%A3o-do-valor-padr%C3%A3o-da-rela%C3%A7%C3%A3o-entre-gasolina-e-etanol). 
+
+# 6. Caso de uso Exibe a Melhor Opção
+
+Este caso de uso exibe o resultado do calculo dos 70% que foi pedido no [RF04](https://github.com/gabriel1734/avaliacao-1PD/wiki/Requisitos#rf04-inserir-o-valor-do-litro).
+
+Para mais informações sobre o Requisito, consulte o [RF06](https://github.com/gabriel1734/avaliacao-1PD/wiki/Requisitos#rf06-exibe-a-melhor-op%C3%A7%C3%A3o).
+
+# 7. caso de uso Alteração do valor Padrão da relação entre Gasolina e Etanol
+Este caso informa o calculo referente as informações do [RF05](https://github.com/gabriel1734/avaliacao-1PD/wiki/Requisitos#rf05-inserir-o-valor-do-kml)
+
+Para mais informações sobre o Requisito, consulte o [RF06](https://github.com/gabriel1734/avaliacao-1PD/wiki/Requisitos#rf06-exibe-a-melhor-op%C3%A7%C3%A3o)
+
+
+
+
+
 
