@@ -1,5 +1,5 @@
 # Requisitos Funcionais
-##  Calcular combustível, Editar dados e Sair
+
 
 # RF01 (Calcular Combustível)
 
