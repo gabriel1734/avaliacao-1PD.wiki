@@ -1,5 +1,6 @@
 ### Os casos de uso descrevem o comportamento básico do sistema. A figura abaixo exibe o diagrama de casos de uso do sistema.
 ![Diagrama de casos de uso](https://github.com/gabriel1734/avaliacao-1PD/assets/161648575/0704be5e-cdce-4d9a-adf1-f0558c711ffd)
+![Opera Instantâneo_2024-03-07_193953_app diagrams net](https://github.com/gabriel1734/avaliacao-1PD/assets/161648575/4451e702-e4cb-4521-b8d6-a08ca887ff97)
 
 
 # 1. Caso de Uso Calcular Combustível 
